@@ -45,8 +45,8 @@ It’s ideal for learning **Flask**, demonstrating **CRUD operations**, and expl
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/username/flask-todo-app.git
-   cd flask-todo-app
+   git clone https://github.com/sandeshpp17/todo.git
+   cd todo
    ```
 
 2. Create and activate a virtual environment:
